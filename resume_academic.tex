@@ -1,0 +1,125 @@
+\documentclass[a4paper,10pt]{article}
+
+% Compile with XeLaTeX or LuaLaTeX.
+\usepackage{fontspec}
+\IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
+\usepackage[margin=1.55cm, top=1.35cm, bottom=1.4cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fontawesome5}
+\usepackage[unicode,hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{ragged2e}
+
+\definecolor{ink}{HTML}{172033}
+\definecolor{muted}{HTML}{4B5563}
+\definecolor{rule}{HTML}{9CA3AF}
+\color{ink}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\tabcolsep}{0pt}
+\renewcommand{\arraystretch}{1.08}
+\setlist[itemize]{leftmargin=1.15em, nosep, topsep=2pt, itemsep=2pt}
+\titleformat{\section}{\large\bfseries\scshape\color{ink}}{}{0pt}{}[\vspace{-2pt}\color{rule}\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+
+\newcommand{\entry}[3]{%
+  \begin{tabularx}{\linewidth}{@{}>{\RaggedRight\arraybackslash}p{3.15cm} X@{}}
+    {\small\color{muted}#1} & \textbf{#2}\\[-1pt]
+    & #3
+  \end{tabularx}\vspace{3pt}
+}
+\newcommand{\role}[2]{\textit{#1}\hfill{\small\color{muted}#2}}
+\newcommand{\smallgap}{\vspace{2pt}}
+
+\begin{document}
+
+% Header
+\begin{center}
+  {\LARGE\bfseries Mustafa Sohail}\\[4pt]
+  {\small
+  \faEnvelope\ \href{mailto:mustufasohail7@gmail.com}{mustufasohail7@gmail.com}
+  \quad \faMobile*\ +92 317 1144882
+  \quad \faGlobe\ \href{https://mustafasohail7.github.io}{Portfolio}}\\[2pt]
+  {\small
+  \faLinkedin\ \href{https://www.linkedin.com/in/mustafa-sohail-187ab4206/}{LinkedIn}
+  \quad \faGithub\ \href{https://github.com/Mustafasohail7}{GitHub}}
+\end{center}
+
+\section{Education}
+\entry{2020--2024}
+  {BSc in Computer Engineering \textnormal{--- Habib University, Pakistan}}
+  {HU-TOPS Scholar (100\% scholarship).}
+\entry{2018--2020}
+  {Higher Secondary School Certificate \textnormal{--- Aga Khan Higher Secondary School, Pakistan}}
+  {Distinction Award for Highest Score in Mathematics.}
+
+\section{Professional Experience}
+\entry{Nov 2026--Present}
+  {JS Bank, Pakistan}
+  {\role{Assistant Manager -- Cybersecurity}{}}
+% The JS Bank entry is intentionally concise because the role is recent.
+\entry{Jul 2024--Nov 2026}
+  {K-Electric, Pakistan}
+  {\role{Assistant Manager -- Cybersecurity}{}
+   \begin{itemize}
+     \item Designed and delivered two in-house security platforms: a Security Assessment Automation Platform integrating threat intelligence, dynamic analysis, and AI analysis, and an Operational Technology Vulnerability Management platform that automated remediation workflows and significantly reduced manual effort.
+     \item Strengthened Application Security by implementing Shift Left Security through CI/CD-integrated source code reviews and secure coding initiatives, while securing web, mobile, API, and LLM applications using DAST and SAST across the software development lifecycle.
+     \item Conducted Offensive Security engagements including Red Team, Purple Team, and Breach \& Attack Simulation exercises, strengthening Web Application Firewall, Next Generation Firewall, and Microsoft Entra ID security controls.
+     \item Assessed and hardened the security architecture of enterprise technologies including PAM, EDR, NDR, SIEM, VMware, Proxy, and EMS, while implementing the SANS Vulnerability Management Maturity Model (VMMM) Level 2.
+     \item Performed threat hunting, compromise assessments, cyber drills, and secure configuration assessments to validate detection capabilities, identify indicators of compromise, and improve organizational security posture.
+   \end{itemize}}
+\entry{Jun 2023--Dec 2023}
+  {XovoTech}
+  {\role{Junior React Developer}{}
+   \begin{itemize}
+     \item Contributed to the development and deployment of three dynamic React projects, delivering responsive, production-ready applications with multiple design and functionality variants.
+     \item Collaborated in a six-member team to gather requirements and deliver tailored solutions, ensuring stakeholder needs were met while maintaining high-quality design and performance.
+   \end{itemize}}
+\entry{Jun 2022--Aug 2022}
+  {Habib University}
+  {\role{Research Student}{}
+   \begin{itemize}
+     \item Supported faculty research investigating renewable energy integration for a flowmeter device through literature review, technical analysis, and presentation of research findings.
+     \item Developed simulation models in Simulink and performed MATLAB-based data analysis, comparing simulation and experimental results to evaluate project feasibility.
+   \end{itemize}}
+
+\newpage
+\section{Research and Academic Projects}
+\entry{2022--2024}
+  {Satellite-Based Monitoring of Surface Water Changes in Pakistan Using Landsat 8/9 Imagery}
+  {Two-person group project. My individual contribution focused on satellite-data collection and processing, water-body identification, and change analysis. I built an automated pipeline using the US Geological Survey (USGS) API to retrieve imagery for 30 locations across the Indus Basin, optimising downloads to reduce storage and bandwidth requirements. I developed and compared two methods for identifying water in satellite images, selected the more reliable method through experimental testing, and co-developed an approach to identify where water appeared, disappeared, or remained unchanged and calculate changes in surface area. We evaluated the approach using data from Rahim Yar Khan and Manchar Lake, including observations from 2022--2024. I also contributed to system testing and the map-based visualisation interface.}
+
+\section{Certifications and Achievements}
+\textbf{Certifications}
+\begin{itemize}
+  \item Certified Ethical Hacker (CEH) -- EC-Council, Oct 2026.
+  \item \href{https://certs.ine.com/a94fd2a6-f00c-460d-ac60-462147fbde23}{Junior Penetration Tester (eJPT)} -- INE, Sep 2025.
+  \item \href{https://www.credly.com/badges/0286da72-eb8e-45db-bfad-28cd2af7c71a/public_url}{Junior Cybersecurity Analyst Career Path} -- Cisco Networking Academy, Oct 2024.
+  \item \href{https://www.credly.com/badges/e31cce24-1238-4274-869e-a73954eae98c/public_url}{Certified in Cybersecurity (CC)} -- ISC\textsuperscript{2}, Nov 2024.
+\end{itemize}
+\textbf{Achievements}
+\begin{itemize}
+  \item Finalist, Ignite National Cybersecurity Hackathon, 2024.
+  \item Top 1\% globally -- TryHackMe.
+  \item Top 20\% -- HackTheBox Sherlock Hackathon, 2025.
+\end{itemize}
+
+\section{Technical Skills}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{5.15cm} X@{}}
+Cybersecurity & Application Security, VAPT, DAST, SAST, Web, Mobile, API and LLM Security, Secure SDLC, Secure Code Review, Red Teaming, Purple Teaming, Breach \& Attack Simulation, Threat Hunting, Vulnerability Management, Attack Surface Management.\\[3pt]
+Frameworks and Tools & MITRE ATT\&CK, OWASP, NIST, SANS VMMM, Burp Suite, Wazuh, Atomic Red Team, Wireshark, WAF, NGFW, EDR, NDR, SIEM, Microsoft Entra ID.\\[3pt]
+Development and Platforms & Python, C++, JavaScript, Git, CI/CD, Linux, VMware.
+\end{tabularx}
+
+\section{Languages}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{3.15cm} X@{}}
+English & IELTS Academic: Overall band 8.5.\\
+Urdu & Native.
+\end{tabularx}
+
+\end{document}
